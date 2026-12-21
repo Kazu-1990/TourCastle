@@ -6,3 +6,4 @@ compatibility_date = "2024-11-01"
 # آدرس پوشه‌ی عکس‌ها در گیت‌هاب (ریپو باید Public باشد)
 # USER و REPO را عوض کن
 IMAGE_BASE_URL = "https://raw.githubusercontent.com/Kazu-1990/TourCastle/main/images"
+IMAGE_VERSION = "2"
