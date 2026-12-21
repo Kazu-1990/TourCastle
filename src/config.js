@@ -1,5 +1,6 @@
 // ساختار صفحه‌ها و دکمه‌ها. برای تغییر دکمه‌ها فقط همین فایل را ویرایش کن.
 import { T } from './texts.js';
+import { CASTLE_PAGES } from './castle.js';
 
 const back = (to) => [{ text: '🔙 بازگشت', to }];
 
@@ -14,7 +15,7 @@ export const PAGES = {
     buttons: [
       [{ text: '📜 تاریخچه ناتلرل', to: 'history' }],
       [{ text: '🧬 نژادها', to: 'races' }, { text: '🏰 خاندان‌ها', to: 'families' }],
-      [{ text: '🗺 بخش‌های کستل', alert: 'dev' }],
+      [{ text: '🗺 بخش‌های کستل', to: 'castle' }],
       [{ text: '👑 مقامات', to: 'officials' }, { text: '⚖️ قوانین', to: 'rules' }],
     ],
   },
@@ -39,4 +40,7 @@ export const PAGES = {
   families: { image: 'family.jpg', text: T.families, buttons: [back('main')] },
   officials: { image: 'magh.jpg', text: T.officials, buttons: [back('main')] },
   rules: { image: 'Rule.jpg', text: T.rules, buttons: [back('main')] },
+
+  // بخش‌های کستل (فایل castle.js)
+  ...CASTLE_PAGES,
 };
