@@ -9,8 +9,10 @@ function clip(text) {
   return text.length > CAPTION_LIMIT ? text.slice(0, CAPTION_LIMIT - 1) + '…' : text;
 }
 
+// IMAGE_VERSION را هر وقت عکسی عوض کردی بالا ببر تا تلگرام عکس جدید را بگیرد
 function imageUrl(env, name) {
-  return `${env.IMAGE_BASE_URL.replace(/\/$/, '')}/${name}`;
+  const v = env.IMAGE_VERSION || '1';
+  return `${env.IMAGE_BASE_URL.replace(/\/$/, '')}/${name}?v=${v}`;
 }
 
 const nowSec = () => Math.floor(Date.now() / 1000);
